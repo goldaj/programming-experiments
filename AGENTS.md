@@ -17,3 +17,8 @@ Préserver la provenance et ne jamais écraser les versions existantes. Document
 - Lire `docs/ADVENTURE_GUIDE.md`. Les tests d'état, sauvegardes, choix conditionnels et terminaison se trouvent dans `tests/test_branching_adventure.py`.
 - Commandes CI : `python -m unittest discover -s tests -p 'test_branching_adventure.py' -v` et `python python/branching-adventure-qt/play_cli.py --audit`. Vérifier les runs réels avant de déclarer tests verts.
 - Préserver toutes les sauvegardes locales `.adventure_save.json` (ignorées) ; ne pas les versionner ou les remplacer par des exemples. Vérifier GUI sur un vrai poste PyQt5 avant merge. Pas de fusion automatique.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
