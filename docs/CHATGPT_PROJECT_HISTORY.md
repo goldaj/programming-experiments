@@ -23,3 +23,10 @@ Les transcriptions exactes des échanges précédents et leurs horaires ne sont 
 - Implémentation sur branche `feat/branching-adventure-engine-20261029` en **préservant** le `main.py` originel : moteur data-driven Python standard, histoire française de 18 scènes/7 fins, reprise de sauvegarde atomique, moteur de conditions pour inventaire/drapeaux, interface terminal et nouvelle interface PyQt distincte.
 - Preuves prévues : tests `tests/test_branching_adventure.py` (fin accessibles, gates, restauration, erreurs, parcours CLI) et workflow Python 3.10/3.12 ; exécution réelle à confirmer dans Actions, validation graphique PyQt5 à effectuer sur poste.
 - Instructions : ne pas forger de mesures, conserver l'original et les sauvegardes locales, ne pas fusionner sans revue. Lire `docs/ADVENTURE_GUIDE.md`.
+
+## 2026-12-26 — Comparer les fins accessibles de l’aventure Python
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Les deux audits donnent les sept mêmes fins. Les codes de retour concordent également pour une fin inaccessible et un récit invalide. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
