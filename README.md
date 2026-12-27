@@ -44,3 +44,7 @@ python python/branching-adventure-qt/play_qt.py
 ```
 
 Aucun réseau n'est utilisé. Une sauvegarde `.adventure_save.json` est créée localement et ignorée par Git. Les deux interfaces partagent le même moteur et le même format de sauvegarde. Tests automatiques sans PyQt : `python -m unittest discover -s tests -p 'test_branching_adventure.py' -v`. Voir [Guide aventure](docs/ADVENTURE_GUIDE.md) pour la reprise Codex, les limites et les méthodes de test.
+
+## Licence
+
+Les programmes et explications originaux de goldaj sont sous [licence MIT](LICENSE). Les énoncés provenant de tiers, notamment de Project Euler, et les bibliothèques telles que PyQt5 restent soumis à leurs propres conditions.
